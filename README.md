@@ -1,12 +1,12 @@
 # 🤖 AI Telegram Calendar Assistant
 
-An AI-powered Telegram assistant built using **Make.com AI Agents** that enables users to manage their **Google Calendar** through natural language conversations.
+An AI-powered Telegram assistant built using **Make.com AI Agents** that enables users to manage **Google Calendar** through natural language conversations.
 
-Users can create, update, delete, and search calendar events directly from Telegram without opening Google Calendar.
+The assistant understands user requests, determines the appropriate calendar action, and performs operations such as creating, updating, deleting, and searching calendar events—all through Telegram.
 
 ---
 
-## 🚀 Features
+## ✨ Features
 
 - 📅 Create Google Calendar events using natural language
 - ✏️ Update existing events
@@ -16,22 +16,22 @@ Users can create, update, delete, and search calendar events directly from Teleg
 - 💬 Conversation memory for context-aware interactions
 - 🔒 Automatic handling of private events
 - 🌍 Default timezone support (Asia/Kolkata)
-- ⏰ Default event duration of 1 hour if not specified
+- ⏰ Default event duration of one hour when not specified
 - 📱 Telegram chatbot interface
 
 ---
 
 ## 🛠️ Tech Stack
 
-- Make.com
-- Make AI Agent
-- Telegram Bot API
-- Google Calendar API
-- OpenAI / Make AI Provider
+- **Make.com**
+- **Make AI Agents**
+- **Telegram Bot API**
+- **Google Calendar API**
+- **OpenAI / Make AI Provider**
 
 ---
 
-## 🏗️ Architecture
+## 🏗️ System Architecture
 
 ```
 Telegram User
@@ -70,19 +70,18 @@ AI-Telegram-Calendar-Assistant/
 ├── screenshots/
 │
 ├── README.md
-├── LICENSE
-└── .gitignore
+└── LICENSE
 ```
 
 ---
 
-## ⚙️ Setup
+## 🚀 Setup
 
-1. Create a Make.com account.
-2. Import the provided Blueprint.
+1. Download or clone this repository.
+2. Import the blueprint into Make.com.
 3. Connect your Telegram Bot.
 4. Connect your Google Calendar account.
-5. Configure the AI Agent with the provided system prompt.
+5. Configure the AI Agent using the provided system prompt.
 6. Turn the scenario ON.
 7. Start chatting with your Telegram bot.
 
@@ -90,7 +89,7 @@ AI-Telegram-Calendar-Assistant/
 
 ## 💬 Example Commands
 
-```
+```text
 Create a meeting tomorrow at 3 PM.
 
 Schedule lunch with Rahul next Friday.
@@ -112,20 +111,21 @@ Find my next event.
 
 ## 📸 Screenshots
 
-Add screenshots here after uploading them.
+Add screenshots of:
 
-- Workflow
-- Telegram Conversation
-- Google Calendar
+- Make.com workflow
+- Telegram conversation
+- Google Calendar events
+- AI Agent configuration
 
 ---
 
-## 🎯 Future Improvements
+## 🔮 Future Improvements
 
 - Google Meet link generation
 - Gmail integration
-- WhatsApp support
-- Voice message scheduling
+- Voice message support
+- WhatsApp integration
 - Notion integration
 - Slack integration
 - Multi-calendar support
@@ -134,7 +134,7 @@ Add screenshots here after uploading them.
 
 ## 📄 License
 
-This project is licensed under the MIT License.
+This project is licensed under the **MIT License**.
 
 ---
 
@@ -142,9 +142,11 @@ This project is licensed under the MIT License.
 
 **Tanushri Mahesh Palleda**
 
-- GitHub: https://github.com/YOUR_USERNAME
+- GitHub: https://github.com/Tanushrimp000
 - LinkedIn: https://www.linkedin.com/in/tanushri-mahesh-palleda-435b67337
 
 ---
 
-⭐ If you found this project useful, consider giving it a star!
+## ⭐ Support
+
+If you found this project useful, consider giving it a ⭐ on GitHub.
